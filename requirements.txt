@@ -1,0 +1,10 @@
+streamlit
+lancedb
+sentence-transformers
+langchain-text-splitters
+llama-cpp-python
+python-docx
+pyspellchecker
+python-dotenv
+numpy
+pandas
